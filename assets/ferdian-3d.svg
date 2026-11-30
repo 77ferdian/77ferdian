@@ -1,0 +1,68 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
+  <title id="title">Ferdian developer profile banner</title>
+  <desc id="description">A dark blue 3D developer workspace with floating code panels.</desc>
+  <defs>
+    <linearGradient id="background" x1="80" y1="0" x2="1120" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07152E"/>
+      <stop offset="0.5" stop-color="#102B58"/>
+      <stop offset="1" stop-color="#10142F"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="700" y1="95" x2="998" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#254E88" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#10264E" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="cube" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#5DE3FF"/>
+      <stop offset="1" stop-color="#7A7CFF"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#030817" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#background)"/>
+  <circle cx="168" cy="80" r="110" fill="#376DFF" fill-opacity="0.28" filter="url(#glow)"/>
+  <circle cx="1050" cy="325" r="145" fill="#915CFF" fill-opacity="0.24" filter="url(#glow)"/>
+  <path d="M0 332C172 271 270 413 470 328C666 245 727 314 870 267C1013 220 1118 229 1200 176V420H0V332Z" fill="#0A1C3D" fill-opacity="0.72"/>
+  <g opacity="0.34" stroke="#77D9FF">
+    <path d="M56 118H390"/>
+    <path d="M56 140H307"/>
+    <path d="M56 340H488"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="66" y="177" fill="#A3E9FF" font-size="17" font-weight="700" letter-spacing="4">HELLO, I AM</text>
+    <text x="62" y="244" fill="white" font-size="64" font-weight="800" letter-spacing="-2">FERDIAN</text>
+    <text x="66" y="285" fill="#B8C8E8" font-size="22" font-weight="500">Full-Stack Developer · Building useful things</text>
+    <g transform="translate(66 313)">
+      <rect width="155" height="38" rx="19" fill="#193D71" stroke="#4CB9EA" stroke-opacity="0.65"/>
+      <circle cx="21" cy="19" r="5" fill="#6CF4C4"/>
+      <text x="37" y="24" fill="#D5F8FF" font-size="14" font-weight="700">OPEN TO BUILD</text>
+    </g>
+  </g>
+  <g filter="url(#shadow)">
+    <g transform="translate(740 70) rotate(-6 142 112)">
+      <rect width="290" height="220" rx="20" fill="url(#glass)" stroke="#70D8FF" stroke-opacity="0.55"/>
+      <circle cx="28" cy="27" r="6" fill="#FF7B91"/>
+      <circle cx="48" cy="27" r="6" fill="#FFD46C"/>
+      <circle cx="68" cy="27" r="6" fill="#71E6B1"/>
+      <path d="M30 68H109" stroke="#68DEFF" stroke-width="10" stroke-linecap="round"/>
+      <path d="M30 94H177" stroke="#D1D9FF" stroke-opacity="0.8" stroke-width="9" stroke-linecap="round"/>
+      <path d="M30 119H128" stroke="#9C8BFF" stroke-width="9" stroke-linecap="round"/>
+      <path d="M30 144H214" stroke="#D1D9FF" stroke-opacity="0.55" stroke-width="9" stroke-linecap="round"/>
+      <path d="M30 170H159" stroke="#68DEFF" stroke-opacity="0.75" stroke-width="9" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(1018 127) rotate(13 51 51)">
+      <path d="M0 28L49 0L102 28V80L49 108L0 80V28Z" fill="url(#cube)"/>
+      <path d="M0 28L49 56L102 28M49 56V108" stroke="#D5F9FF" stroke-opacity="0.75" stroke-width="3"/>
+    </g>
+    <g transform="translate(684 278) rotate(9 68 42)">
+      <rect width="136" height="84" rx="14" fill="#142F60" stroke="#8BA8FF" stroke-opacity="0.6"/>
+      <path d="M26 30L43 42L26 54M61 55H103" stroke="#9CEFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g fill="#C6F6FF" fill-opacity="0.8">
+    <circle cx="606" cy="101" r="3"/><circle cx="650" cy="150" r="2"/><circle cx="1045" cy="62" r="3"/><circle cx="1139" cy="119" r="2"/><circle cx="546" cy="346" r="2"/>
+  </g>
+</svg>

@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ferdian&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Web%20Development%20Enthusiast&descSize=16&descAlignY=60" width="100%" />
+  <img src="./assets/ferdian-3d.svg" alt="Ferdian — Full-Stack Developer" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=7DCFFF&center=true&vCenter=true&width=600&lines=Clean+Code+Architecture+%26+AI+Integration;Building+User-Centric+Web+Experiences;RESTful+APIs+%26+Scalable+Systems" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=66D9EF&center=true&vCenter=true&width=650&lines=Designing+useful+web+experiences;Turning+ideas+into+clean+systems;Learning%2C+building%2C+shipping." alt="Typing introduction" />
 </div>
 
 <p align="center">
@@ -23,17 +23,21 @@
 
 ## About Me
 
-I am a **Full-Stack Web Development Enthusiast** with hands-on experience building 5+ projects. I enjoy translating complex requirements into modern, user-centric web experiences, with a strong passion for clean code architecture, RESTful APIs, and AI integration.
+```ts
+const ferdian = {
+  role: "Full-Stack Developer",
+  focus: ["Web apps", "REST APIs", "Clean architecture"],
+  exploring: ["AI integration", "Scalable systems"],
+  collaboration: "Open to web and open-source projects"
+};
+```
 
-- **Focus**: Full-Stack Web Development with Javascript Framework
-- **Exploring**: AI service integration and scalable software architecture
-- **Collaboration**: Open to collaborating on web development and open-source projects
-- **Connect**: Reach out via [LinkedIn](https://www.linkedin.com/in/7ferdian/)
+I enjoy turning complex requirements into clear, useful digital experiences. When I am not building, I am learning new ways to make software more thoughtful, maintainable, and human-friendly.
 
 <br />
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" />
 
-## Tech Stack
+## Toolbox
 
 <p align="center">
   <img src="https://img.shields.io/badge/Visual%20Basic%20.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Visual Basic .NET" />
@@ -62,7 +66,7 @@ I am a **Full-Stack Web Development Enthusiast** with hands-on experience buildi
 <br />
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" width="100%" />
 
-## GitHub Stats
+## GitHub Activity
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=77ferdian&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&hide_rank=true" alt="GitHub statistics" />
@@ -71,6 +75,10 @@ I am a **Full-Stack Web Development Enthusiast** with hands-on experience buildi
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=77ferdian&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <i>“Build with curiosity. Improve with intention.”</i>
 </p>
 
 <div align="center">
