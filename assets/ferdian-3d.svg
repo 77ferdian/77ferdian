@@ -23,8 +23,14 @@
     </filter>
   </defs>
   <rect width="1200" height="420" rx="28" fill="url(#background)"/>
-  <circle cx="168" cy="80" r="110" fill="#376DFF" fill-opacity="0.28" filter="url(#glow)"/>
-  <circle cx="1050" cy="325" r="145" fill="#915CFF" fill-opacity="0.24" filter="url(#glow)"/>
+  <circle cx="168" cy="80" r="110" fill="#376DFF" fill-opacity="0.28" filter="url(#glow)">
+    <animate attributeName="r" values="105;126;105" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="0.18;0.36;0.18" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1050" cy="325" r="145" fill="#915CFF" fill-opacity="0.24" filter="url(#glow)">
+    <animate attributeName="r" values="140;164;140" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="6s" repeatCount="indefinite"/>
+  </circle>
   <path d="M0 332C172 271 270 413 470 328C666 245 727 314 870 267C1013 220 1118 229 1200 176V420H0V332Z" fill="#0A1C3D" fill-opacity="0.72"/>
   <g opacity="0.34" stroke="#77D9FF">
     <path d="M56 118H390"/>
@@ -42,6 +48,7 @@
     </g>
   </g>
   <g filter="url(#shadow)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="4s" repeatCount="indefinite"/>
     <g transform="translate(740 70) rotate(-6 142 112)">
       <rect width="290" height="220" rx="20" fill="url(#glass)" stroke="#70D8FF" stroke-opacity="0.55"/>
       <circle cx="28" cy="27" r="6" fill="#FF7B91"/>
@@ -54,6 +61,7 @@
       <path d="M30 170H159" stroke="#68DEFF" stroke-opacity="0.75" stroke-width="9" stroke-linecap="round"/>
     </g>
     <g transform="translate(1018 127) rotate(13 51 51)">
+      <animateTransform attributeName="transform" type="rotate" values="13 1069 181;23 1069 181;13 1069 181" dur="5s" repeatCount="indefinite" additive="sum"/>
       <path d="M0 28L49 0L102 28V80L49 108L0 80V28Z" fill="url(#cube)"/>
       <path d="M0 28L49 56L102 28M49 56V108" stroke="#D5F9FF" stroke-opacity="0.75" stroke-width="3"/>
     </g>
@@ -63,6 +71,7 @@
     </g>
   </g>
   <g fill="#C6F6FF" fill-opacity="0.8">
+    <animate attributeName="fill-opacity" values="0.25;1;0.25" dur="2.5s" repeatCount="indefinite"/>
     <circle cx="606" cy="101" r="3"/><circle cx="650" cy="150" r="2"/><circle cx="1045" cy="62" r="3"/><circle cx="1139" cy="119" r="2"/><circle cx="546" cy="346" r="2"/>
   </g>
 </svg>
